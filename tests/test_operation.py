@@ -11,3 +11,6 @@ def test_sub():
     assert sub(0, 1) == -1
     assert sub(-1, -1) == 0
     assert sub(10, 5) == 5  
+
+def test_add_commutative_property():
+    assert add(7, 11) == add(11, 7)
